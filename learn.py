@@ -1,11 +1,11 @@
 from groq import generate_response
 def reinforcement_learning_activity():
     print("\n====  REINFORCEMENT LEARNING ACTIVITY ====")
-    promt = input("Enter a promt for the AI MOdel (e.g, 'Describe The Lion')").strip()
-    if not promt:
-        print("Please enter a promt to run the activity.")
+    prompt = input("Enter a prompt for the AI MOdel (e.g, 'Describe The Lion')").strip()
+    if not prompt:
+        print("Please enter a prompt to run the activity.")
         return
-    initial_responce = generate_response(promt, temparature=0.3, max_tokens=1024)
+    initial_responce = generate_response(prompt, temparature=0.3, max_tokens=1024)
     print(f"\nInitial AI Responce: {initial_responce}")
     try:
         rating = int(input("Rate the response from 1(bad) to 5(good):").strip())
